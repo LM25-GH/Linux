@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="播放_关">icon/sp1.png</file>
+        <file alias="播放_开">icon/sp2.png</file>
+        <file alias="主题背景">icon/Video_player_bj.png</file>
+        <file alias="暂停_开">icon/zt1.png</file>
+        <file alias="暂停_关">icon/zt2.png</file>
+    </qresource>
+</RCC>

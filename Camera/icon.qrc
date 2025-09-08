@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="主题背景">icon/Camera_bj.png</file>
+        <file alias="摄像头_关">icon/Camera_g.png</file>
+        <file alias="摄像头_开">icon/Camera_k.png</file>
+    </qresource>
+</RCC>

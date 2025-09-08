@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="头像1">icon/head.png</file>
+        <file alias="头像2">icon/head_img.png</file>
+        <file alias="主题背景">icon/Smart_AI_bj.png</file>
+        <file>syszux/syszuxpinyin</file>
+        <file alias="deepseek">icon/DeepSeek.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,32 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="主页面_背景">icon/2_1.png</file>
+        <file alias="开灯">icon/dp.png</file>
+        <file alias="关灯">icon/dp1.png</file>
+        <file alias="头像">icon/head.png</file>
+        <file alias="家电控制">icon/jiadian1.png</file>
+        <file alias="家电状态">icon/jiadian2.png</file>
+        <file alias="LED">icon/led.png</file>
+        <file alias="温湿度">icon/wenshidu.png</file>
+        <file alias="红灯">icon/hongdeng.png</file>
+        <file alias="黄灯">icon/huangdeng.png</file>
+        <file alias="绿灯">icon/ludeng.png</file>
+        <file alias="音响">icon/beep.png</file>
+        <file alias="风扇">icon/fan.png</file>
+        <file alias="震动马达">icon/moto.png</file>
+        <file alias="旋钮_关">icon/close.png</file>
+        <file alias="旋钮_开1档">icon/part1.png</file>
+        <file alias="旋钮_开2档">icon/part2.png</file>
+        <file alias="旋钮_开3档">icon/part3.png</file>
+        <file alias="按钮_关">icon/ann1.png</file>
+        <file alias="按钮_开">icon/ann2.png</file>
+        <file alias="机械狗_开">icon/dog1.png</file>
+        <file alias="机械狗_关">icon/dog2.png</file>
+        <file alias="光电_开">icon/gd1.png</file>
+        <file alias="光电_关">icon/gd2.png</file>
+        <file alias="火焰_开">icon/huo1.png</file>
+        <file alias="火焰_关">icon/huo2.png</file>
+        <file alias="人体_关">icon/rt1.png</file>
+        <file alias="人体_开">icon/rt2.png</file>
+    </qresource>
+</RCC>

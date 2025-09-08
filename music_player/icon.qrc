@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="主题背景">icon/music_player_bj.png</file>
+        <file alias="我们是光荣的武警部队-武警部队合唱团.mp3">lyrics/2.txt</file>
+        <file alias="中国人民解放军军歌-解放军合唱团.mp3">lyrics/4.txt</file>
+        <file alias="音乐播放_开">icon/bf1.png</file>
+        <file alias="音乐播放_关">icon/bf2.png</file>
+        <file alias="音乐上一首_开">icon/sys1.png</file>
+        <file alias="音乐上一首_关">icon/sys2.png</file>
+        <file alias="音乐下一首_开">icon/xys1.png</file>
+        <file alias="音乐下一首_关">icon/xys2.png</file>
+        <file>mu/gif1.gif</file>
+        <file alias="音乐音箱">icon/go4.png</file>
+        <file alias="吉他">icon/jt.png</file>
+        <file alias="听音乐">icon/tyy.png</file>
+        <file alias="音乐列表">icon/lb.png</file>
+        <file>music/27890880.mp3</file>
+        <file>music/1914679871.mp3</file>
+    </qresource>
+</RCC>

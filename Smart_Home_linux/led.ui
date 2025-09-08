@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LED</class>
+ <widget class="QWidget" name="LED">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>700</width>
+    <height>480</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>700</width>
+    <height>480</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QPushButton" name="pushButton_led1">
+   <property name="geometry">
+    <rect>
+     <x>41</x>
+     <y>132</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led2">
+   <property name="geometry">
+    <rect>
+     <x>207</x>
+     <y>132</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led3">
+   <property name="geometry">
+    <rect>
+     <x>373</x>
+     <y>132</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led4">
+   <property name="geometry">
+    <rect>
+     <x>41</x>
+     <y>309</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led6">
+   <property name="geometry">
+    <rect>
+     <x>373</x>
+     <y>309</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led5">
+   <property name="geometry">
+    <rect>
+     <x>207</x>
+     <y>309</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led_allg">
+   <property name="geometry">
+    <rect>
+     <x>539</x>
+     <y>132</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_led_allk">
+   <property name="geometry">
+    <rect>
+     <x>539</x>
+     <y>309</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>120</width>
+     <height>120</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>led1</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_zt">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>700</width>
+     <height>80</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>700</width>
+     <height>80</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>700</width>
+     <height>80</height>
+    </size>
+   </property>
+   <property name="text">
+    <string>zt</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <zorder>pushButton_led2</zorder>
+  <zorder>pushButton_led3</zorder>
+  <zorder>pushButton_led4</zorder>
+  <zorder>pushButton_led6</zorder>
+  <zorder>pushButton_led5</zorder>
+  <zorder>pushButton_led_allg</zorder>
+  <zorder>pushButton_led_allk</zorder>
+  <zorder>label_zt</zorder>
+  <zorder>pushButton_led1</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

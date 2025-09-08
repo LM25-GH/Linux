@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="主题背景">icon/Calendar_bj.png</file>
+    </qresource>
+</RCC>

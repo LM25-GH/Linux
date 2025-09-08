@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="多云">icon/weather_cloudy.png</file>
+        <file alias="大雪">icon/weather_dx.png</file>
+        <file alias="大雨">icon/weather_dy.png</file>
+        <file alias="雷阵雨">icon/weather_lzy.png</file>
+        <file alias="晴">icon/weather_q.png</file>
+        <file alias="日出">icon/weather_sunrise.png</file>
+        <file alias="日落">icon/weather_sunset.png</file>
+        <file alias="温度">icon/weather_temperature.png</file>
+        <file alias="雾">icon/weather_w.png</file>
+        <file alias="风">icon/weather_wind.png</file>
+        <file alias="小雪">icon/weather_xx.png</file>
+        <file alias="小雨">icon/weather_xy.png</file>
+        <file alias="阴">icon/weather_y.png</file>
+        <file alias="中雪">icon/weather_zx.png</file>
+        <file alias="阵雨">icon/weather_zy.png</file>
+        <file alias="中雨">icon/weather_zyu.png</file>
+        <file>weather/city.txt</file>
+        <file alias="搜索">icon/ss.png</file>
+        <file alias="主题背景">icon/Weather_Forecast_bj.png</file>
+        <file>syszux/syszuxpinyin</file>
+    </qresource>
+</RCC>

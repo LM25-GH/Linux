@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "bsp_usart_printf.h": "c",
+        "main.h": "c",
+        "stm32f4xx.h": "c",
+        "bsp_tim7_sg90.h": "c",
+        "bsp_usart3_esp8266.h": "c",
+        "bsp_esp8266_wifi_tcp.h": "c",
+        "bsp_usart1_asrpro.h": "c",
+        "bsp_tim_start_key.h": "c",
+        "stdbool.h": "c",
+        "bsp_gpio_led.h": "c",
+        "bsp_tim_sg90.h": "c"
+    }
+}

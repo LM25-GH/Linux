@@ -1,0 +1,66 @@
+..\output\main.o: ..\Code\main.c
+..\output\main.o: ..\Code\main.h
+..\output\main.o: D:\learning software\Keil uVision5 MDK 536\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\output\main.o: D:\learning software\Keil uVision5 MDK 536\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+..\output\main.o: D:\learning software\Keil uVision5 MDK 536\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+..\output\main.o: ..\Core\stm32f4xx.h
+..\output\main.o: ..\Drivers\CMSIS\core_cm4.h
+..\output\main.o: D:\learning software\Keil uVision5 MDK 536\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\output\main.o: ..\Drivers\CMSIS\core_cmInstr.h
+..\output\main.o: ..\Drivers\CMSIS\core_cmFunc.h
+..\output\main.o: ..\Drivers\CMSIS\core_cmSimd.h
+..\output\main.o: ..\Core\system_stm32f4xx.h
+..\output\main.o: ..\Core\stm32f4xx_conf.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_adc.h
+..\output\main.o: ..\Core\stm32f4xx.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_crc.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_dbgmcu.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_dma.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_exti.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_flash.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_gpio.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_i2c.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_iwdg.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_pwr.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_rcc.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_rtc.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_sdio.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_spi.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_syscfg.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_tim.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_usart.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_wwdg.h
+..\output\main.o: ..\Drivers\inc\misc.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_cryp.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_hash.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_rng.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_can.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_dac.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_dcmi.h
+..\output\main.o: ..\Drivers\inc\stm32f4xx_fsmc.h
+..\output\main.o: ..\BSP\inc\Bsp_GPIO_LED.h
+..\output\main.o: ..\Code\main.h
+..\output\main.o: ..\BSP\inc\Bsp_GPIO_KEY.h
+..\output\main.o: ..\Code\Delay.h
+..\output\main.o: ..\BSP\inc\Bsp_RTC.h
+..\output\main.o: ..\BSP\inc\Bsp_USART_printf.h
+..\output\main.o: ..\BSP\inc\Bsp_USART3_ESP8266.h
+..\output\main.o: ..\BSP\inc\Bsp_ESP8266_WIFI_TCP.h
+..\output\main.o: ..\BSP\inc\Bsp_USART1_ASRPRO.h
+..\output\main.o: ..\BSP\inc\Bsp_TIM_SG90.h
+..\output\main.o: ..\BSP\inc\Bsp_TIM7_SG90.h
+..\output\main.o: ..\OLED\OLED_Data.h
+..\output\main.o: ..\OLED\OLED.h
+..\output\main.o: ..\Code\Demo_03.h
+..\output\main.o: ..\FreeRTOS\include\FreeRTOS.h
+..\output\main.o: D:\learning software\Keil uVision5 MDK 536\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\output\main.o: ..\Core\FreeRTOSConfig.h
+..\output\main.o: ..\FreeRTOS\include\projdefs.h
+..\output\main.o: ..\FreeRTOS\include\portable.h
+..\output\main.o: ..\FreeRTOS\include\deprecated_definitions.h
+..\output\main.o: ..\FreeRTOS\portable\ARM_CM4F\portmacro.h
+..\output\main.o: ..\FreeRTOS\include\mpu_wrappers.h
+..\output\main.o: ..\FreeRTOS\include\task.h
+..\output\main.o: ..\FreeRTOS\include\list.h
+..\output\main.o: ..\FreeRTOS\include\semphr.h
+..\output\main.o: ..\FreeRTOS\include\queue.h
