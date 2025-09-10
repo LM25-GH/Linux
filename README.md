@@ -1,4 +1,4 @@
-# 搭载Linux_Buildroot_Qt与FreeRTOS：智能家居与机器狗管家系统
+# 搭载Linux Buildroot Qt与FreeRTOS的智能家居与机器狗管家
 
 ## 介绍
 
